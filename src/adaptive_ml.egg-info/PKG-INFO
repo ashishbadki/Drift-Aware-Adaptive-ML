@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: adaptive-ml
+Version: 0.1.0
+Summary: A research framework for drift-aware adaptive machine learning
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: openml
+Dynamic: license-file
